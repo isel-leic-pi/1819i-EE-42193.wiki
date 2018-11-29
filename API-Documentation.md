@@ -30,8 +30,8 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;TODO |  |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
@@ -57,9 +57,9 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;league_id <br>&nbsp;&nbsp;&nbsp;&nbsp;area <br>&nbsp;&nbsp;&nbsp;&nbsp;name <br>&nbsp;&nbsp;&nbsp;&nbsp;current_season <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;id <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;start_date <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;end_date |  <br>integer<br>string<br>string<br>object<br>integer<br>string<br>string |
-| 403 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 200 | **object**<br>&nbsp; &nbsp; league_id <br>&nbsp; &nbsp; area <br>&nbsp; &nbsp; name <br>&nbsp; &nbsp; current_season <br>&nbsp; &nbsp; &nbsp; &nbsp; id <br>&nbsp; &nbsp; &nbsp; &nbsp; start_date <br>&nbsp; &nbsp; &nbsp; &nbsp; end_date |  <br>integer<br>string<br>string<br>object<br>integer<br>string<br>string |
+| 403 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
@@ -73,8 +73,8 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;TODO |  |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
@@ -111,8 +111,8 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 201 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;TODO |  |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 201 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
@@ -149,8 +149,8 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 201 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;TODO |  |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 201 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
@@ -171,8 +171,8 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;TODO |  |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
@@ -193,8 +193,8 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 201 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;TODO |  |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 201 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
@@ -215,8 +215,8 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;TODO |  |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
@@ -246,8 +246,8 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;TODO |  |
-| 404 | **object**<br>&nbsp;&nbsp;&nbsp;&nbsp;status_message<br>&nbsp;&nbsp;&nbsp;&nbsp;status_code |<br>string<br>integer |
+| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 404 | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
 
 [Back to top](#top)
 
