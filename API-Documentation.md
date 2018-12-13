@@ -76,8 +76,22 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp; &nbsp; league_id <br>&nbsp; &nbsp; area <br>&nbsp; &nbsp; name <br>&nbsp; &nbsp; current_season <br>&nbsp; &nbsp; &nbsp; &nbsp; id <br>&nbsp; &nbsp; &nbsp; &nbsp; start_date <br>&nbsp; &nbsp; &nbsp; &nbsp; end_date |  <br>integer<br>string<br>string<br>object<br>integer<br>string<br>string |
+| 200 | **object**<br>&nbsp; &nbsp; league_id <br>&nbsp; &nbsp; area <br>&nbsp; &nbsp; name <br>&nbsp; &nbsp; **current_season** <br>&nbsp; &nbsp; &nbsp; &nbsp; id <br>&nbsp; &nbsp; &nbsp; &nbsp; start_date <br>&nbsp; &nbsp; &nbsp; &nbsp; end_date |  <br>integer<br>string<br>string<br>object<br>integer<br>string<br>string |
 | 4XX<br>5XX | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+
+* **Example:**
+```json
+{
+    "league_id": 2003,
+    "area": "Netherlands",
+    "name": "Eredivisie",
+    "current_season": {
+        "id": 156,
+        "start_date": "2018-08-10",
+        "end_date": "2019-05-12"
+    }
+}
+```
 
 [Back to top](#top)
 
@@ -91,8 +105,29 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 200 | **object**<br>&nbsp; &nbsp; total_groups <br>&nbsp; &nbsp; **groups**<br>&nbsp; &nbsp; &nbsp; &nbsp; group_id <br>&nbsp; &nbsp; &nbsp; &nbsp; name <br>&nbsp; &nbsp; &nbsp; &nbsp; description <br>&nbsp; &nbsp; &nbsp; &nbsp; description |  <br>integer<br>array[object]<br>string<br>string<br>string<br>integer |
 | 4XX<br>5XX | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+
+* **Example:**
+```json
+{
+    "total_groups": 2,
+    "groups": [
+        {
+            "group_id": "fQ12345678eFV2B6FlqS",
+            "name": "Example Group - Updated",
+            "description": "Example group description - Updated",
+            "teams_count": 2
+        },
+        {
+            "group_id": "r6ysnmcBNosGXavWGACw",
+            "name": "Random Group",
+            "description": "Random group description",
+            "teams_count": 2
+        }
+    ]
+}
+```
 
 [Back to top](#top)
 
@@ -129,8 +164,16 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 201 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 201 |  **object**<br>&nbsp; &nbsp; message<br>&nbsp; &nbsp; group_id |<br>string<br>string |
 | 4XX<br>5XX | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+
+* **Example:**
+```json
+{
+    "message": "group created",
+    "group_id": "i2y7qGcBTVLXbD8SUyY_"
+}
+```
 
 [Back to top](#top)
 
@@ -167,8 +210,16 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 201 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 200 | **object**<br>&nbsp; &nbsp; message<br>&nbsp; &nbsp; group_id |<br>string<br>string |
 | 4XX<br>5XX | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+
+* **Example:**
+```json
+{
+    "message": "group updated",
+    "group_id": "i2y7qGcBTVLXbD8SUyY_"
+}
+```
 
 [Back to top](#top)
 
@@ -189,8 +240,23 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 200 | **object**<br>&nbsp; &nbsp; id <br>&nbsp; &nbsp; name <br>&nbsp; &nbsp; description <br>&nbsp; &nbsp; **teams** <br>&nbsp; &nbsp; &nbsp; &nbsp; id <br>&nbsp; &nbsp; &nbsp; &nbsp; name |  <br>string<br>string<br>string<br>array[object]<br>integer<br>string |
 | 4XX<br>5XX | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+
+* **Example:**
+```json
+{
+    "id": "i2y7qGcBTVLXbD8SUyY_",
+    "name": "Sexto Grupo",
+    "description": "Descricao do sexto grupo",
+    "teams": [
+        {
+            "name": "VfB Stuttgart",
+            "id": 10
+        }
+    ]
+}
+```
 
 [Back to top](#top)
 
@@ -211,8 +277,16 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 201 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 200 | **object**<br>&nbsp; &nbsp; message<br>&nbsp; &nbsp; group_id |<br>string<br>string |
 | 4XX<br>5XX | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+
+* **Example:**
+```json
+{
+    "message": "group updated",
+    "group_id": "i2y7qGcBTVLXbD8SUyY_"
+}
+```
 
 [Back to top](#top)
 
@@ -233,8 +307,16 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 200 | **object**<br>&nbsp; &nbsp; message<br>&nbsp; &nbsp; group_id |<br>string<br>string |
 | 4XX<br>5XX | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+
+* **Example:**
+```json
+{
+    "message": "group updated",
+    "group_id": "i2y7qGcBTVLXbD8SUyY_"
+}
+```
 
 [Back to top](#top)
 
@@ -264,8 +346,31 @@
 
 | Status                                  | Schema |  Type |
 |:---------------------------------------:|:-------|:----:|
-| 200 | **object**<br>&nbsp; &nbsp; TODO |  |
+| 200 | **object**<br>&nbsp; &nbsp; total_teams <br>&nbsp; &nbsp; **teams** <br>&nbsp; &nbsp; &nbsp; &nbsp; team_id <br>&nbsp; &nbsp; &nbsp; &nbsp; total_matches <br>&nbsp; &nbsp; &nbsp; &nbsp; **matches** <br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; match_id <br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; league_id <br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; date <br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; status <br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; home_team <br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; away_team |  <br>integer<br>array[object]<br>integer<br>integer<br>array[object]<br>integer<br>integer<br>string<br>string<br>string<br>string |
 | 4XX<br>5XX | **object**<br>&nbsp; &nbsp; status_message<br>&nbsp; &nbsp; status_code |<br>string<br>integer |
+
+* **Example:**
+```json
+{
+    "total_teams": 1,
+    "teams": [
+        {
+            "team_id": 10,
+            "total_matches": 1,
+            "matches": [
+                {
+                    "match_id": 235750,
+                    "league_id": 2002,
+                    "date": "2018-10-20T13:30:00Z",
+                    "status": "FINISHED",
+                    "home_team": "VfB Stuttgart",
+                    "away_team": "BV Borussia 09 Dortmund"
+                }
+            ]
+        }
+    ]
+}
+```
 
 [Back to top](#top)
 
