@@ -3,7 +3,7 @@
 | Description                                 | Method | Path                                              |
 |:--------------------------------------------|:-------|:--------------------------------------------------|
 | [List all leagues](#e1)                     | GET    | /foca/leagues                                     |
-| [List teams from a league](#e2)             | GET    | /foca/leagues/{league_id}                         |
+| [Details of a particular league](#e2)       | GET    | /foca/leagues/{league_id}                         |
 | [List groups of favorite teams](#e3)        | GET    | /foca/favorites/groups                            |
 | [Create group of favorite teams](#e4)       | POST   | /foca/favorites/groups                            |
 | [Edit a particular group](#e5)              | PUT    | /foca/favorites/groups/{group_id}                 |
