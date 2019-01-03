@@ -3,4 +3,4 @@
 * Correr a colecção do Postman referente ao Elasticsearch
 * Na diretoria onde está o ficheiro package.json executar o comando `npm install`
 * De seguida, `npm start`
-* Abrir o browser [aqui](localhost:8080).
+* Abrir o browser [aqui](http://localhost:8080).
