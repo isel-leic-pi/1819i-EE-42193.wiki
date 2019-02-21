@@ -1,1 +1,5 @@
-Welcome to the 1819i-EE-42193 wiki!
+# FOCA - FOotball Chelas Application
+
+### Documents:
+* [API Documentation](API-Documentation)
+* [Getting Started](Getting-Started)
